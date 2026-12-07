@@ -1,4 +1,3 @@
-```markdown
 # RF Link Budget Analysis and Performance Evaluation
 
 A Python-based RF engineering project focused on analyzing wireless communication link performance through mathematical modeling and simulation.
@@ -73,5 +72,3 @@ Simulation outputs represent theoretical estimates, not field measurement result
 **Mirza Wisnu Armano**  
 Electrical Engineering — Telecommunications  
 Independent RF Engineering Learning Project
-
-```
